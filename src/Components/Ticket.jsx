@@ -1,5 +1,5 @@
 import React from "react";
-import QRCodeTicket from "../components/QRCodeTicket";
+import QRCodeTicket from "../Components/QRCodeTicket";
 
 function Ticket() {
   return (
