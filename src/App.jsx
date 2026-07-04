@@ -1,11 +1,11 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom"
 
-import Navbar from "./components/Navbar"
-import Footer from "./components/Footer"
-import Notification from "./components/Notification"
-import SearchBar from "./components/SearchBar"
-import Seat from "./components/Seat"
-import QRCodeTicket from "./components/QRCodeTicket"
+import Navbar from "./Components/Navbar"
+import Footer from "./Components/Footer"
+import Notification from "./Components/Notification"
+import SearchBar from "./Components/SearchBar"
+import Seat from "./Components/Seat"
+import QRCodeTicket from "./Components/QRCodeTicket"
 import Home from "./pages/Home";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
