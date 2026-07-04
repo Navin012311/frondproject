@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom"
 import Navbar from "./Components/Navbar"
 import Footer from "./Components/Footer"
 import Notification from "./Components/Notification"
-import SearchBar from "./Components/SearchBar"
+import SearchBar from "./Components/Searchbar"
 import Seat from "./Components/Seat"
 import QRCodeTicket from "./Components/QRCodeTicket"
 import Home from "./pages/Home";
