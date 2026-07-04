@@ -1,0 +1,218 @@
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+/* Fade In */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Slide Up */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Slide Left */
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Slide Right */
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Zoom In */
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Floating Animation */
+@keyframes floating {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Pulse */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.06);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Glow Effect */
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 5px rgba(216,27,96,.4);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(216,27,96,.8);
+    }
+    100% {
+        box-shadow: 0 0 5px rgba(216,27,96,.4);
+    }
+}
+
+/* ===========================
+   APPLY ANIMATIONS
+=========================== */
+
+/* Navbar */
+.navbar{
+    animation: slideDown .8s ease;
+}
+
+@keyframes slideDown{
+    from{
+        transform: translateY(-100%);
+    }
+    to{
+        transform: translateY(0);
+    }
+}
+
+/* Hero */
+.hero{
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.hero h1{
+    animation: slideUp 1s ease;
+}
+
+.hero p{
+    animation: fadeIn 2s ease;
+}
+
+/* Search Box */
+.search-box{
+    animation: slideUp 1.2s ease;
+}
+
+/* Cards */
+.card{
+    animation: zoomIn .8s ease;
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.03);
+}
+
+/* Dashboard Cards */
+.dashboard-card{
+    animation: floating 4s ease-in-out infinite;
+}
+
+/* Buttons */
+.btn{
+    transition: all .3s ease;
+}
+
+.btn:hover{
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,.2);
+}
+
+/* Forms */
+form{
+    animation: slideUp .8s ease;
+}
+
+/* Tables */
+table{
+    animation: fadeIn 1s ease;
+}
+
+/* Ticket Card */
+.ticket-card{
+    animation: zoomIn .8s ease;
+}
+
+/* Chart */
+.chart-card{
+    animation: slideUp .8s ease;
+}
+
+/* Notification */
+.notification{
+    animation: slideLeft .6s ease;
+}
+
+/* Screen */
+.screen{
+    animation: glow 2s infinite;
+}
+
+/* Seat Animation */
+.seat{
+    transition: all .3s ease;
+}
+
+.available:hover{
+    transform: scale(1.15);
+    animation: pulse .5s;
+}
+
+.selected{
+    animation: pulse .6s;
+}
+
+/* Images */
+img{
+    transition: transform .5s ease;
+}
+
+img:hover{
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer{
+    animation: fadeIn 1.5s ease;
+}
